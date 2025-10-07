@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | Dexmarn Credit Finance</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="dashboard-header">
+  <h1>Admin Dashboard</h1>
+  <button id="logoutBtn">Logout</button>
+</header>
+
+<main class="dashboard-main">
+  <h2>Loan Applications</h2>
+  <table id="loanTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Phone</th>
+        <th>Email</th>
+        <th>Purpose</th>
+        <th>Amount</th>
+        <th>Total Due</th>
+        <th>Due Date</th>
+        <th>Payment Completed</th>
+        <th>Proof</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Loans will appear here -->
+    </tbody>
+  </table>
+  <button id="clearRecordsBtn">Clear Paid Records</button>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

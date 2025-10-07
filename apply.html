@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply | Dexmarn Credit Finance</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <div class="logo">Dexmarn Credit Finance</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="apply.html" class="active">Apply</a></li>
+      <li><a href="search.html">Repay</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html" class="login-btn">Admin</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="apply-section">
+  <h1>Apply for a Loan</h1>
+  <form id="loanForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="text" id="purpose" placeholder="Purpose of Loan" required>
+    <input type="number" id="amount" placeholder="Amount (K20 - K300)" min="20" max="300" required>
+    <button type="submit">Submit Application</button>
+  </form>
+
+  <div class="repayment-details">
+    <h2>💰 Repayment Details:</h2>
+    <p>Bank: BSP, Branch: Vanimo</p>
+    <p>Account Number: 7009308490</p>
+    <p>Account Name: Demien Danny</p>
+  </div>
+
+  <div class="payment-complete">
+    <h2>Payment Completed?</h2>
+    <p>After sending your repayment via mobile transfer, click below and upload proof:</p>
+    <a href="search.html" class="btn">Payment Complete</a>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

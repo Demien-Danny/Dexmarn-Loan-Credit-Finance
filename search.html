@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repay | Dexmarn Credit Finance</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <div class="logo">Dexmarn Credit Finance</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="apply.html">Apply</a></li>
+      <li><a href="search.html" class="active">Repay</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html" class="login-btn">Admin</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="search-section">
+  <h1>Search Loan Record</h1>
+  <input type="text" id="searchInput" placeholder="Enter Name, Phone or Email">
+  <button id="searchBtn">Search</button>
+
+  <div id="loanDetails" style="display:none;">
+    <h2>Loan Details</h2>
+    <p id="loanInfo"></p>
+    <input type="file" id="repaymentProof">
+    <button id="submitProofBtn">Submit Proof</button>
+    <p id="paymentStatus"></p>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
